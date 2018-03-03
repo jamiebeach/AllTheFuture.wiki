@@ -1,6 +1,6 @@
 # All the Future
 
-The past is mostly known and unchangeable. The present is a fleeting moment. But the future; now you're talking! The future is exciting. It has infinite possibilities and provides hope.
+The past is unchangeable. It is merely something that we can only reflect on to help provide guidance to making better decisions. It is not something that we should spend too much effort fussing over. Ironically, the same goes for what lies ahead. Anxiety about the future is also not particularly good for anyone's well being. In fact, living in the moment has become a focal point of many spiritual and life betterment practices. Certainly when being fully present, fully engaged with the current situation and of the mind to only really be concerned with the now, life can be much more fulfilling. Philosophers have for ages spent their efforts dedicated to this way of thinking.
 
 The purpose of this project is to create a compendium of the Future. The intention is to curate articles and write  about the various trajectories that humanity is moving towards.
 
